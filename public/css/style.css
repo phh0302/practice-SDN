@@ -1,0 +1,6 @@
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.stat { border-left: 4px solid var(--bs-primary) !important; }
+.group-row td { background: var(--bs-primary-bg-subtle) !important; font-size: .9rem; }
+.table td, .table th { white-space: nowrap; }
+.table td.fw-medium { white-space: normal; }
